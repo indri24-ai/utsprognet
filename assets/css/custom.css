@@ -1,0 +1,322 @@
+
+
+/*GLOBAL STYLE */
+body {
+  background: url("../img/Goldenish.jpg") no-repeat center center fixed;
+  background-size: cover;
+  font-family: "Playfair Display", serif;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+h3,
+h4 {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 600;
+  color: #fff3e0;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
+}
+
+/* HEADER*/
+.app-content-header {
+  background: rgba(0, 0, 0, 0.55);
+  padding: 50px 0 35px;
+  text-align: center;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.15);
+}
+
+/*KONTEN (MAIN CARD STYLE)*/
+.card-body {
+  background: rgba(222, 198, 198, 0.632);
+  border-radius: 16px;
+  padding: 40px 35px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  color: #af1313ca;
+}
+
+.card-body h3 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2rem;
+}
+
+/* Warna judul h3 di dalam card-body */
+.card-body h3 {
+  color: #5c4033; /* coklat gelap */
+  font-weight: 600; /* sedikit tebal agar terlihat elegan */
+  margin: 0; /* hapus margin default jika perlu */
+}
+
+/*FORM STYLE*/
+.form-label {
+  color: #5a4633;
+  font-weight: 600;
+}
+
+.form-control,
+.form-select,
+textarea {
+  background: rgba(252, 252, 252, 0.15);
+  border: 1px solid rgba(15, 14, 14, 0.25);
+  color: #120d0dc0;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.form-control::placeholder,
+textarea::placeholder {
+  color: #120d0dc0;
+}
+
+.form-control:focus,
+.form-select:focus,
+textarea:focus {
+  background: rgba(255, 255, 255, 0.25);
+  border-color: #d9b48f;
+  box-shadow: 0 0 8px #d9b48f;
+  color: #262424c9;
+}
+
+/*CARD FOOTER (TOMBOL BAGIAN BAWAH) */
+.card-footer {
+  background-color: transparent; /* hilangkan latar */
+  border-top: none; /* hilangkan garis atas */
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between; /* tombol Start-End */
+  flex-wrap: wrap;
+}
+
+/* TOMBOL */
+.btn {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 26px;
+  margin: 6px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+}
+
+.mt-4 {
+  text-align: center; /* tombol di tengah */
+}
+
+.btn-primary {
+  background-color: #d9b48f;
+  color: #5a4633;
+}
+
+.btn-primary:hover {
+  background-color: #c7a075;
+  transform: translateY(-2px);
+}
+
+.btn-success {
+  background-color: #b48a60;
+  color: #5a4633;
+}
+
+.btn-success:hover {
+  background-color: #a1754e;
+  transform: translateY(-2px);
+}
+
+.btn-warning {
+  background-color: #e0c097;
+  color: #5a4633;
+}
+
+.btn-warning:hover {
+  background-color: #d0af7a;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.btn-danger {
+  background-color: #b85c5c;
+  color: #fff;
+}
+
+.btn-danger:hover {
+  background-color: #a14b4b;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background-color: #857d74;
+  color: #fff;
+}
+
+.btn-secondary:hover {
+  background-color: #6d665f;
+  transform: translateY(-2px);
+}
+
+/* PRODUK DISPLAY (BERANDA) */
+.product-row {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 50px;
+}
+
+.product {
+  width: 140px;
+  height: 140px;
+  border-radius: 12px;
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+  transition: all 0.4s ease;
+}
+
+.product:hover {
+  transform: scale(1.08);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+}
+
+/* PRODUK GAMBAR */
+.product-1 {
+  background-image: url("../img/1.jpg");
+}
+.product-2 {
+  background-image: url("../img/2.jpg");
+}
+.product-3 {
+  background-image: url("../img/4.jpg");
+}
+.product-4 {
+  background-image: url("../img/Jewellery.jpg");
+}
+.product-5 {
+  background-image: url("../img/7.jpg");
+}
+
+/* SIDEBAR NAVBAR */
+.app-sidebar {
+  background: linear-gradient(180deg, #5a4633 0%, #b8996f 100%);
+  color: #fff;
+  border-right: 2px solid #d9b48f;
+}
+
+.app-sidebar .nav-link {
+  color: #fff;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.app-sidebar .nav-link:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #f5deb3;
+}
+
+.app-sidebar .brand-link {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+}
+
+.app-sidebar .brand-image {
+  width: 40px;
+  height: 40px;
+  margin-right: 10px;
+}
+
+.app-sidebar .brand-text {
+  font-family: "Playfair Display", serif;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #fff3e0;
+}
+
+/*  FOOTER */
+.app-footer {
+  background: linear-gradient(180deg, #b8996f 0%, #5a4633 100%) !important;
+  color: #fff;
+  text-align: center;
+  padding: 10px;
+  font-size: 0.95rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.app-footer strong {
+  color: #ffe8c6;
+}
+
+/*  RESPONSIVE  */
+@media (max-width: 768px) {
+  h3 {
+    font-size: 2rem;
+  }
+
+  .product {
+    width: 120px;
+    height: 120px;
+  }
+
+  .app-content-header {
+    padding: 40px 0 20px;
+  }
+
+  .btn {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Navbar full width tanpa jarak */
+.app-header.navbar {
+  width: 100%;
+
+  padding: 0.5rem 1rem;
+  margin: 0;
+}
+
+/* Navbar transparan tanpa latar belakang */
+.app-header.navbar {
+  background: linear-gradient(
+    180deg,
+    #b8996f 0%,
+    #5a4633 100%
+  ) !important; /* hilangkan latar */
+  border: none; /* hilangkan garis bawah */
+  box-shadow: none; /* hilangkan bayangan */
+  padding: 0.5rem 1rem;
+  margin: 0;
+}
+
+/* Hilangkan padding container */
+.app-header .container-fluid {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+/* Hamburger hitam tebal */
+.navbar-nav .nav-link[data-lte-toggle="sidebar"] i {
+  color: #000;
+  font-weight: 900;
+  font-size: 1.6rem;
+  transition: 0.2s;
+}
+
+/* Efek hover hamburger */
+.navbar-nav .nav-link[data-lte-toggle="sidebar"]:hover i {
+  color: #000;
+  transform: scale(1.1);
+}
+
+/* Ikon pencarian tetap netral */
+.navbar-nav.ms-auto .nav-link i {
+  color: #000;
+  font-size: 1.3rem;
+}
+
+
+
+
